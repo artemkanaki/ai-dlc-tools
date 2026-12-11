@@ -1,0 +1,17 @@
+{
+  "windowTokens": 250000,
+  "budgetRatio": 0.8,
+  "fallbackBaseOverheadTokens": 35000,
+  "charsPerToken": 3.5,
+  "rereadFactor": 1.3,
+  "editReadCapTokens": 3500,
+  "missingFileTokens": 3000,
+  "symbolReadTokens": 700,
+  "imageTokens": 1600,
+  "tokensPerChangedLine": 15,
+  "verifyRunTokens": 4000,
+  "verifyRunsPerStep": 2,
+  "explorationFactor": 1.5,
+  "reasoningFactor": 0.25,
+  "safetyFactor": 1.0
+}
